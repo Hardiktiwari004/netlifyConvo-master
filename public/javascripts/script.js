@@ -1,0 +1,1 @@
+gsap.from(".txtanim",{duration:.8,opacity:0,ease:Expo.easeInOut,y:20,stagger:.5}),gsap.from(".btn",{duration:.3,opacity:0,ease:"easeInOut",delay:1.2,y:15,stagger:.2});
